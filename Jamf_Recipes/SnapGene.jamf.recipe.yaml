@@ -3,11 +3,11 @@ Description: |
 
 Identifier: com.github.eth-its-recipes.jamf.SnapGene
 MinimumVersion: "2.3"
-ParentRecipe: com.github.eth-its-recipes.pkg.SnapGene
+ParentRecipe: com.github.homebysix.pkg.SnapGeneViewer
 
 Input:
   NAME: SnapGene
-  MAJOR_VERSION: "8"
+  MAJOR_VERSION: "9"
   POLICY_NAME: "%NAME% (Testing)"
   SELFSERVICE_DISPLAY_NAME: "%NAME% (Testing)"
   PKG_CATEGORY: Science & Math
