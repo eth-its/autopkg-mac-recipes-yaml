@@ -80,6 +80,8 @@ Input:
 
     If the Floating License is already installed, it will be moved and stored elsewhere on your drive, so that you can re-apply it later if required. If the Node license has previously already been activated on this computer, it will be moved back into place. Otherwise, you will have to activate the Node license after installation.
 
+    This product needs a license activation per computer where it is installed. Go to [IT-Shop](https://itshop.ethz.ch), and order a license for Matlab Node for Mac. You will receive an email once the ITShop request is complete - the ITShop website now shows the license and instructions on how to activate your installation.
+
     This is a very large package (>20 GB) and may take a long time to install. We do not recommend installing it on an external Wi-Fi network or over VPN. Please ensure that your computer is connected to the mains and does not go to sleep.
 
     Version: %version%
