@@ -1,0 +1,23 @@
+Description: Downloads the latest verison of Jabra Direct
+Identifier: com.github.eth-its-recipes.download.JabraDirect
+MinimumVersion: 0.3.0
+
+Input:
+  NAME: Jabra Direct
+  DOWNLOAD_URL: "https://jabraxpressonlineprod.blob.core.windows.net/jdo/JabraDirectSetup.dmg"
+
+Process:
+  - Processor: URLDownloader
+    Arguments:
+      url: "%DOWNLOAD_URL%"
+      filename: "%NAME%.dmg"
+
+  - Processor: EndOfCheckPhase
+
+  - Processor: CodeSignatureVerifier
+    Arguments:
+      input_path: "%pathname%/JabraDirectSetup.pkg"
+      expected_authority_names:
+        - "Developer ID Installer: GN Audio AS (55LV32M29R)"
+        - Developer ID Certification Authority
+        - Apple Root CA
