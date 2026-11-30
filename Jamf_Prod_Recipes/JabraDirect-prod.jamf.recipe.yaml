@@ -6,3 +6,4 @@ ParentRecipe: com.github.eth-its-recipes.jamf.template-preset-prod-no-users
 Input:
   NAME: Jabra Direct
   UNTESTED_RECIPE_IDENTIFIER: local.jamf.JabraDirect
+  TRIGGER_NAME: JabraDirect-install
