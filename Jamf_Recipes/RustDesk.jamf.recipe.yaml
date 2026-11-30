@@ -13,7 +13,7 @@ Input:
   SELFSERVICE_DESCRIPTION: |
     Fast Open-Source Remote Access and Support Software.
     
-    Please make sure to read the folling manual to [grant Permissions](https://rustdesk.com/docs/en/client/mac/)
+    Please make sure to read the following manual to [grant Permissions](https://rustdesk.com/docs/en/client/mac/) if they are not pre-approved.
 
     Version: %version%
     Category: %PKG_CATEGORY%
