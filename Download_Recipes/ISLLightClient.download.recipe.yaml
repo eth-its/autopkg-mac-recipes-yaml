@@ -3,7 +3,9 @@ Identifier: com.github.eth-its-recipes.download.ISLLightClient
 MinimumVersion: "2.3"
 
 Input:
-  DOWNLOAD_URL: https://swarley.ethz.ch/download/ISLLightClient?platform=mac
+  PLATFORM: macarm64
+  #for Platform, choose macarm64 for Apple Silicon, or mac for Intel
+  DOWNLOAD_URL: "https://swarley.ethz.ch/download/ISLLightClient?platform=%PLATFORM%"
   NAME: ISL Light Client
 
 Process:
