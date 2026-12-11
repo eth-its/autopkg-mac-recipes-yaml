@@ -1,0 +1,10 @@
+Description: Creates a Self-Service Policy available to members of a Testing group.
+Identifier: com.github.eth-its-recipes.jamf.GrokBuild-nodes
+ParentRecipe: com.github.eth-its-recipes.jamf.template-nodes
+MinimumVersion: "2.3"
+
+Input:
+  NAME: Grok Build
+  UNTESTED_RECIPE_IDENTIFIER: local.jamf.GrokBuild
+  POLICY_TEMPLATE: Policy-untested-selfservice-forcedescription.xml
+  SP_PROCESS_NAME: "Grok Build.app"
