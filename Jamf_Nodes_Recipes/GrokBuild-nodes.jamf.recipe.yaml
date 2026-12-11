@@ -7,5 +7,5 @@ Input:
   NAME: Grok Build
   UNTESTED_RECIPE_IDENTIFIER: local.jamf.GrokBuild
   POLICY_TEMPLATE: Policy-untested-selfservice-forcedescription.xml
-  POLICY_RUN_COMMAND: "jamf policy -event Cursor-uninstall; echo 'Installation of %NAME% complete'"
+  POLICY_RUN_COMMAND: "rm -rf /Applications/Cursor.app; echo 'Installation of %NAME% complete'"
   SP_PROCESS_NAME: "Grok Build.app"

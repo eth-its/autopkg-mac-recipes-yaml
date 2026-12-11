@@ -7,3 +7,4 @@ Input:
   NAME: Grok Build
   UNTESTED_RECIPE_IDENTIFIER: local.jamf.GrokBuild
   SELFSERVICE_POLICY_TEMPLATE: Policy-prod-selfservice-install-all-computers-forcedescription.xml
+  TRIGGER_POLICY_RUN_COMMAND: "rm -rf /Applications/Cursor.app; echo 'Installation of %NAME% complete'"
