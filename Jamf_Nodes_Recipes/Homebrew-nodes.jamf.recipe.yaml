@@ -5,6 +5,11 @@ MinimumVersion: "2.3"
 
 Input:
   NAME: Homebrew
+  PLATFORM: arm64
+  ARCH: "%PLATFORM%"
+  PLATFORM_EXCLUSION_GROUP_NAME: "Intel Mac"
+  PLATFORM_EXCLUSION: x86_64
+  PLATFORM_EXCLUSION_GROUP_TEMPLATE: SmartGroup-platform.xml
   UNTESTED_RECIPE_IDENTIFIER: local.jamf.Homebrew
   EXTENSION_ATTRIBUTE_NAME: "Homebrew version"
   EXTENSION_ATTRIBUTE_SEARCH_TYPE: does not match regex
@@ -12,7 +17,7 @@ Input:
   EXTENSION_ATTRIBUTE_SCRIPT: Homebrew_version-EA.zsh
   SP_EXECUTABLE_COMMAND: no_app_bundle
   SELFSERVICE_ICON: Homebrew.png
-  TEST_VERSION_INSTALLED_GROUP_TEMPLATE: SmartGroup-test-version-installed-EA.xml
+  TEST_VERSION_INSTALLED_GROUP_TEMPLATE: SmartGroup-test-version-installed-EA-platform.xml
 
   POLICY_NAME: "%NAME% (Testing)"
   SELFSERVICE_DISPLAY_NAME: "%NAME% (Testing)"
@@ -28,7 +33,7 @@ Input:
   SELFSERVICE_DESCRIPTION: "%LAST_RUN_SELFSERVICE_DESCRIPTION%"
   SP_PROCESS_NAME: "%NAME%"
 
-  POLICY_TEMPLATE: Policy-untested-selfservice-scripts-2.xml
+  POLICY_TEMPLATE: Policy-untested-selfservice-platform-scripts-2.xml
   PREINSTALL_SCRIPT_PATH: Homebrew-preinstall.zsh
   PREINSTALL_SCRIPT_NAME: Homebrew-preinstall.zsh
   PREINSTALL_SCRIPT_PRIORITY: Before
