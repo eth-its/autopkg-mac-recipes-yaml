@@ -6,4 +6,4 @@ ParentRecipe: com.github.eth-its-recipes.jamf.template-preset-prod
 Input:
   NAME: Microsoft Defender
   UNTESTED_RECIPE_IDENTIFIER: local.jamf.MicrosoftDefender
-  TRIGGER_OLICY_RUN_COMMAND: "/usr/local/bin/mdatp scan full; echo 'Installation of Microsoft Defender complete'"
+  TRIGGER_POLICY_RUN_COMMAND: "/usr/local/bin/mdatp scan full; echo 'Installation of Microsoft Defender complete'"
