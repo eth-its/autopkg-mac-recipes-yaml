@@ -22,7 +22,7 @@ Input:
   REINSTALL_BUTTON_TEXT: "Install %version%"
   POLICY_TEMPLATE: Policy-untested-selfservice.xml
   SELFSERVICE_ICON: "%NAME%.png"
-  POLICY_RUN_COMMAND: "echo 'Installation of %NAME% complete'"
+  POLICY_RUN_COMMAND: "/usr/local/bin/mdatp scan full; echo 'Installation of Microsoft Defender complete'"
   UPDATE_PREDICATE: "pkg_uploaded != True"
 
 Process:
