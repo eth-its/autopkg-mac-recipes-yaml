@@ -5,6 +5,11 @@ ParentRecipe: com.github.eth-its-recipes.download.Homebrew
 
 Input:
   NAME: Homebrew
+  PLATFORM: arm64
+  ARCH: "%PLATFORM%"
+  PLATFORM_EXCLUSION_GROUP_NAME: "Intel Mac"
+  PLATFORM_EXCLUSION: x86_64
+  PLATFORM_EXCLUSION_GROUP_TEMPLATE: SmartGroup-platform.xml
   POLICY_NAME: "%NAME% (Testing)"
   SELFSERVICE_DISPLAY_NAME: "%NAME% (Testing)"
   PKG_CATEGORY: Administration
@@ -29,7 +34,7 @@ Input:
   POLICY_CATEGORY: Untested
   INSTALL_BUTTON_TEXT: "Install %version%"
   REINSTALL_BUTTON_TEXT: "Install %version%"
-  POLICY_TEMPLATE: Policy-untested-selfservice-scripts-2.xml
+  POLICY_TEMPLATE: Policy-untested-selfservice-platform-scripts-2.xml
   PREINSTALL_SCRIPT_PATH: Homebrew-preinstall.zsh
   PREINSTALL_SCRIPT_NAME: Homebrew-preinstall.zsh
   PREINSTALL_SCRIPT_PRIORITY: Before

@@ -1,10 +1,10 @@
-Description: Downloads the latest NoMachine Enterprise Client.
-Identifier: com.github.eth-its-recipes.download.NoMachineEnterpriseClient
+Description: Downloads the latest NoMachine Player, formerly known as Enterprise Client.
+Identifier: com.github.eth-its-recipes.download.NoMachinePlayer
 MinimumVersion: 0.4.0
 
 Input:
-  NAME: NoMachine Enterprise Client
-  DOWNLOAD_PATTERN: "(https:\/\/.*nomachine-enterprise-client_[0-9\\.\\_]+.dmg)"
+  NAME: NoMachine Player
+  DOWNLOAD_PATTERN: "(https:\/\/.*nomachine-player_[0-9\\.\\_]+.dmg)"
   DOWNLOAD_URL: "https://download.nomachine.com/download/?id=7&platform=mac"
 
 Process:

@@ -1,11 +1,11 @@
 Description: Creates a Self-Service Policy available to members of a Testing group.
-Identifier: com.github.eth-its-recipes.jamf.NoMachineEnterpriseClient-nodes
+Identifier: com.github.eth-its-recipes.jamf.NoMachinePlayer-nodes
 ParentRecipe: com.github.eth-its-recipes.jamf.template-script-nodes
 MinimumVersion: "2.3"
 
 Input:
-  NAME: NoMachine Enterprise Client
-  UNTESTED_RECIPE_IDENTIFIER: local.jamf.NoMachineEnterpriseClient
+  NAME: NoMachine Player
+  UNTESTED_RECIPE_IDENTIFIER: local.jamf.NoMachinePlayer
   SCRIPT_NAME: NoMachine-preinstall.sh
   SCRIPT_PATH: NoMachine-preinstall.sh
   SCRIPT_PRIORITY: Before
