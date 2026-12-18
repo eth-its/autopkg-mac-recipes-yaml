@@ -1,10 +1,10 @@
 Description: Downloads latest NoMachine and builds a package.
-Identifier: com.github.eth-its-recipes.pkg.NoMachineEnterpriseClient
-ParentRecipe: com.github.eth-its-recipes.download.NoMachineEnterpriseClient
+Identifier: com.github.eth-its-recipes.pkg.NoMachinePlayer
+ParentRecipe: com.github.eth-its-recipes.download.NoMachinePlayer
 MinimumVersion: 0.4.0
 
 Input:
-  NAME: NoMachine Enterprise Client
+  NAME: NoMachine Player
 
 Process:
   - Processor: FlatPkgUnpacker
