@@ -16,8 +16,13 @@ appNameCheck="vmware-view"
 function silent_app_quit() {
     # silently kill the application.
     if [[ $(pgrep -ix "$appNameCheck") ]]; then
-    	echo "Closing $appName"
+    	echo "Closing $appNameCheck"
 		/usr/bin/killall "$appNameCheck"
+    fi
+    # silently kill the application.
+    if [[ $(pgrep -ix "$appName") ]]; then
+    	echo "Closing $appName"
+		/usr/bin/killall "$appName"
     fi
 }
 
