@@ -20,9 +20,9 @@ function silent_app_quit() {
 		/usr/bin/killall "$appNameCheck"
     fi
     # silently kill the application.
-    if [[ $(pgrep -ix "$appName") ]]; then
+    if [[ $(pgrep -f "/$appName")  ]]; then
     	echo "Closing $appName"
-		/usr/bin/killall "$appName"
+		/usr/bin/pkill -f "/$appName"
     fi
 }
 
