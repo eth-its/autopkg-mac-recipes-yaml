@@ -5,7 +5,7 @@ MinimumVersion: 0.4.0
 Input:
   NAME: NoMachine Enterprise Client
   DOWNLOAD_PATTERN: "(https:\/\/.*nomachine-enterprise-client_[0-9\\.\\_]+.dmg)"
-  DOWNLOAD_URL: "https://download.nomachine.com/download/?id=7&platform=mac"
+  DOWNLOAD_URL: "https://download.nomachine.com/download/?id=37&platform=mac"
 
 Process:
   - Processor: URLTextSearcher
